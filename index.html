@@ -342,6 +342,22 @@
   }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+  /* BACKUP MODAL */
+  .backup-section { margin-bottom: 16px; }
+  .backup-title { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .backup-desc { font-size: 12px; color: var(--text2); margin-bottom: 10px; line-height: 1.5; }
+  .backup-code {
+    width: 100%; padding: 10px 12px; border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border); background: var(--bg2);
+    color: var(--text3); font-size: 11px; font-family: monospace;
+    resize: none; height: 72px; word-break: break-all;
+  }
+  .backup-code:focus { outline: none; border-color: var(--green); }
+  .backup-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .btn-backup-export { background: var(--green); color: #fff; }
+  .btn-backup-import { background: var(--bg2); color: var(--text); }
+  .backup-divider { height: 1px; background: var(--border); margin: 16px 0; }
+
   select option { background: var(--card); }
 </style>
 </head>
@@ -387,6 +403,7 @@
 </div>
 
 <button class="fab" onclick="openAddModal()">+</button>
+<button class="fab" style="bottom:84px;width:40px;height:40px;font-size:18px;box-shadow:0 2px 10px rgba(74,124,89,0.3);" onclick="openBackupModal()" title="백업/복원">💾</button>
 
 <!-- Detail Modal -->
 <div class="modal-overlay" id="detailModal" onclick="handleOverlayClick(event,'detailModal')">
